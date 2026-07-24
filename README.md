@@ -20,8 +20,8 @@ Welcome to my GitHub profile! I am a final-year B.Tech student in Electronics an
 
 ### 📫 Let's Connect!
 <!-- You can add your LinkedIn link here later! -->
-* LinkedIn: [Your LinkedIn URL]
-* Email: [Your Email Address]
+* LinkedIn: [Prathamesh Kore](https://www.linkedin.com/in/prathamesh-kore)
+* Email: [prathameshkore0@gmail.com](mailto:prathameshkore0@gmail.com)
 
 ---
 ⭐️ *Thanks for visiting my profile!*
