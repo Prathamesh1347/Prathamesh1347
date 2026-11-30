@@ -1,6 +1,4 @@
-# Hi there, I'm Prathamesh Kore! 👋
 
-Welcome to my GitHub profile! I am a final-year B.Tech student in Electronics and Telecommunication Engineering, passionate about software development and solving complex problems. I am currently based in Miraj and actively looking for professional opportunities in Pune.
 # Hi, I'm Prathamesh Kore 👋
 
 ### Java Backend Developer | Spring Boot | REST APIs | MySQL
